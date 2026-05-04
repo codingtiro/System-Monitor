@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>futuristic type monitor info hub</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="app">
+  <div class="grid">
+
+    <div class="panel cpu">
+      <div class="label">CPU</div>
+      <div class="value" id="cpu">--%</div>
+    </div>
+
+    <div class="panel gpu">
+      <div class="label">GPU</div>
+      <div class="value" id="gpu">--%</div>
+    </div>
+
+    <div class="panel ram">
+      <div class="label">RAM</div>
+      <div class="value" id="ram">--%</div>
+    </div>
+
+    <div class="panel visual">
+      <div class="label"></div>
+      <pre id="asciiArt" class="ascii"></pre>
+    </div>
+
+    <div class="panel processes">
+      <div class="label">PROCESSES</div>
+      <div id="processList" class="process-List"></div>
+    </div>
+
+    <div class="panel storage">
+      <div class="label">STORAGE</div>
+      <div class="value" id="storageText">--%</div>
+
+      <div class="bar">
+        <div class="fill" id="storageBar"></div>
+      </div>
+    </div>
+
+    <div class="panel performance">
+      <div class="label">PERFORMANCE</div>
+
+      <div class="legend">
+        <span><i class="dot cpuDot"></i> CPU</span>
+        <span><i class="dot ramDot"></i> RAM</span>
+        <span><i class="dot gpuDot"></i> GPU</span>
+      </div>
+
+      <canvas id="perfChart"></canvas>
+    </div>
+
+  </div>
+</div>
+
+<script defer src="script.js"></script>
+
+</body>
+</html>
